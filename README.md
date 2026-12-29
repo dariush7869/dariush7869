@@ -1,10 +1,12 @@
-# Dariush Manouchehri
-
-**Website Design & Development · Digital Branding · Industrial Business**
+![Dariush Manouchehri — Web design and development](./profile-banner.svg)
 
 > Web design first. Brand-led. Built for business.
 
 My focus is creating digital experiences that combine clear visual design, practical web development and a strong understanding of business needs. I am particularly interested in websites that make complex products, services and ideas simple to explore.
+
+## Technical skills
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=20232A)
 
 ## What I focus on
 
@@ -22,10 +24,6 @@ My focus is creating digital experiences that combine clear visual design, pract
 - Build a visual identity that works across screens and touchpoints.
 - Keep performance, accessibility and discoverability in mind.
 - Treat a website as part of the business, not just its appearance.
-
-## Areas of interest
-
-`Responsive Web`  `UI/UX`  `Digital Identity`  `Corporate Websites`  `Industrial Solutions`
 
 ---
 
