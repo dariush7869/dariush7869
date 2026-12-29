@@ -14,6 +14,12 @@ My focus is creating digital experiences that combine clear visual design, pract
 
 [View live demo](https://dariush7869.github.io/material-index/) · [Explore source code](https://github.com/dariush7869/material-index)
 
+## Website case studies
+
+Three public website design studies covering industrial procurement, product selection and creative digital branding: Pooya Felez Omid, Pooya Sanat Maham and DUORA.
+
+[Explore the case studies](https://github.com/dariush7869/website-case-studies)
+
 ## What I focus on
 
 | Discipline | Direction |
