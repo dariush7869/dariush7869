@@ -8,6 +8,12 @@ My focus is creating digital experiences that combine clear visual design, pract
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=20232A)
 
+## Featured project
+
+**Material Index** — an original responsive industrial catalog with real-time search, category filters, product-detail dialogs and an interactive shortlist. Built with HTML, CSS and JavaScript.
+
+[View live demo](https://dariush7869.github.io/material-index/) · [Explore source code](https://github.com/dariush7869/material-index)
+
 ## What I focus on
 
 | Discipline | Direction |
