@@ -4,6 +4,14 @@
 
 I focus on designing clear, practical digital experiences — from industrial product catalogs and operations interfaces to refined e-commerce concepts. My work combines visual identity, responsive front-end development and an understanding of business needs.
 
+## Live Websites
+
+| Website | Focus | Visit |
+| :--- | :--- | :--- |
+| **DUORA** | Digital studio and web design | [duoradesign.com](https://duoradesign.com/) |
+| **Pooya Felez Omid** | Industrial B2B and procurement | [pfomid.com](https://pfomid.com/) |
+| **Pooya Sanat Maham (PSM Industries)** | Industrial manufacturing and product commerce | [psm-industries.com](https://psm-industries.com/) |
+
 ## Selected work
 
 | Project | Experience | Explore |
