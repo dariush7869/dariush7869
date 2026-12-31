@@ -23,6 +23,18 @@ I focus on designing clear, practical digital experiences — from industrial pr
 
 VELORA, Forge and Material Index are independent portfolio concepts using illustrative content and demo data. The case studies document public websites; they do not imply sole ownership of the brands or projects.
 
+## Open Source Contributions
+
+I contribute to community-maintained projects with a focus on accessible interfaces and practical browser regression testing.
+
+| Project | Contribution | Pull request & verification |
+| :--- | :--- | :--- |
+| **Cert Buddy** | Accessible keyboard shortcut reference with modal focus restoration. | [PR #113](https://github.com/melshae2/cert-buddy/pull/113) · [768/768 assertions passed](https://github.com/dariush7869/cert-buddy/actions/runs/52913535647) |
+| **WebEdiThor** | Isolated keyboard focus inside the editor Preview and preserved iframe interaction. | [PR #17](https://github.com/m3nt41/webedithor/pull/17) · [Firefox & Chrome checks](https://github.com/dariush7869/webedithor/actions/runs/52910829179) · [Mapped regression tests](https://github.com/dariush7869/webedithor/actions/runs/52911016801) |
+| **BetterBohol** | Improved readability and keyboard scrolling of the holidays table. | [PR #130](https://github.com/betterbohol/better-bohol/pull/130) |
+
+All three pull requests were open and awaiting upstream review on 31 December 2026. Follow the PR links for their current status.
+
 ## Technical skills
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=20232A)
